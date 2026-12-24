@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { CategoryBadge } from "@/components/CategoryIcon";
 
 import { news as newsItems, type NewsCategory } from "@/data/news";
 
@@ -64,12 +65,13 @@ export default function NewsPage() {
               <button
                 key={f}
                 onClick={() => setActive(f)}
-                className={`font-inter text-xs font-semibold tracking-widest uppercase px-4 py-2 rounded border transition-colors ${
+                className={`inline-flex items-center gap-2 font-inter text-xs font-semibold tracking-widest uppercase px-4 py-2 rounded border transition-colors ${
                   active === f
                     ? "bg-navy text-white border-navy"
                     : "text-navy/50 border-navy/20 hover:border-navy/50 hover:text-navy/80 bg-white"
                 }`}
               >
+                {f !== ALL && <CategoryBadge category={f} size="sm" />}
                 {f}
               </button>
             ))}
@@ -90,6 +92,8 @@ export default function NewsPage() {
                     rel={item.external ? "noopener noreferrer" : undefined}
                     className="group flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 py-6 hover:opacity-70 transition-opacity"
                   >
+                    <CategoryBadge category={item.category} />
+
                     {/* Date */}
                     <span className="font-inter text-xs text-navy/40 tracking-widest shrink-0 w-24">
                       {item.date}
