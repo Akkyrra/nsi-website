@@ -5,12 +5,12 @@ import { useState } from "react";
 const reports = [
   {
     category: "CREATOR ECONOMY",
-    title: "#004 Creator Enterprise",
+    title: "#004 クリエイターは企業になる ――\n人気が事業を生み、資本として値付けされる回路",
     href: "/reports/004",
   },
   {
     category: "INTANGIBLE ASSETS",
-    title: "#003 Intangible Integration",
+    title: "#003 Intangible Integration ――\n「伝え方の統合」から「無形資産の統合」へ",
     href: "/reports/003",
   },
   {

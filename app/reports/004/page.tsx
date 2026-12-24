@@ -11,6 +11,7 @@ const html = `
   <div class="eyebrow">— NSI REPORT #004 / THESIS</div>
   <h1>Creator<br>Enterprise</h1>
   <div class="subt">From Influencer Marketing to Creator-Led Business</div>
+  <p class="jp-title">クリエイターは企業になる<span>人気が事業を生み、資本として値付けされる回路</span></p>
   <p class="lede">人の人気は、<br><em>誰の、どんな資産として</em>残るのか。</p>
   <p class="intro">クリエイターは、商品を紹介する「配信先」から、商品をつくり、販路を持ち、企業として買収される存在になった。その周りには、彼らの事業をつくり、育て、保有し、買い取るプレイヤーが集まり始めている。本稿は、インフルエンサー活用がPromotionから4P全体へ広がる構図と、人気が事業になり資本として値付けされる市場の現在を描き、その統合の担い手は誰かを問う。</p>
   <div class="by">天野 彬 / Akira Amano — DCXforce Chief Strategy Officer, New Strategy Institute Founding Director</div>
