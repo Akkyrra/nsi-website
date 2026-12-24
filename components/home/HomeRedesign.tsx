@@ -1,17 +1,24 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { FileText, Tv, BookOpen, MessageCircle, Users, Megaphone, Gem, Store, type LucideIcon } from "lucide-react";
+import { CategoryBadge } from "@/components/CategoryIcon";
 import type { NewsItem } from "@/data/news";
 import type { Report } from "@/data/reports";
 
 export const parseDate = (d: string) => new Date(d.replace(/\./g, "-")).getTime();
 
-const MEDIA_OUTLETS = ["Forbes JAPAN", "日経電子版 Think!", "朝日新聞 Business Hub", "広告白書"];
+const MEDIA_OUTLETS: { name: string; icon: LucideIcon }[] = [
+  { name: "Forbes JAPAN", icon: Tv },
+  { name: "日経電子版 Think!", icon: MessageCircle },
+  { name: "朝日新聞 Business Hub", icon: Tv },
+  { name: "広告白書", icon: BookOpen },
+];
 
-const THEMES: { label: string; en: string; href: string }[] = [
-  { label: "ファン資本", en: "Fandomain Capital", href: "/reports/001" },
-  { label: "インフルエンサー施策の資産化", en: "After the Campaign", href: "/reports/002" },
-  { label: "無形資産の統合", en: "Intangible Integration", href: "/reports/003" },
-  { label: "クリエイターの事業化", en: "Creator Enterprise", href: "/reports/004" },
+const THEMES: { label: string; en: string; href: string; icon: LucideIcon }[] = [
+  { label: "ファン資本", en: "Fandomain Capital", href: "/reports/001", icon: Users },
+  { label: "インフルエンサー施策の資産化", en: "After the Campaign", href: "/reports/002", icon: Megaphone },
+  { label: "無形資産の統合", en: "Intangible Integration", href: "/reports/003", icon: Gem },
+  { label: "クリエイターの事業化", en: "Creator Enterprise", href: "/reports/004", icon: Store },
 ];
 
 // light: 紺地の上で使うラベル。現状は同じ gold だが、呼び出し側の意図を残す
@@ -114,11 +121,14 @@ export function NewsStrip({ news }: { news: NewsItem[] }) {
         <ul className="grid flex-1 gap-4 lg:grid-cols-3 lg:gap-8">
           {latest.map((n) => (
             <li key={`${n.date}-${n.title}`}>
-              <SmartLink href={n.href} external={n.external} className="block hover:opacity-70 transition-opacity">
-                <span className="font-inter text-[11px] font-semibold tracking-[0.1em] text-navy/45 uppercase">
-                  {n.date} · {n.category}
+              <SmartLink href={n.href} external={n.external} className="flex gap-3 hover:opacity-70 transition-opacity">
+                <CategoryBadge category={n.category} />
+                <span className="min-w-0">
+                  <span className="font-inter text-[11px] font-semibold tracking-[0.1em] text-navy/45 uppercase">
+                    {n.date} · {n.category}
+                  </span>
+                  <p className="mt-1 line-clamp-2 font-inter text-sm leading-relaxed text-navy">{n.title}</p>
                 </span>
-                <p className="mt-1 line-clamp-2 font-inter text-sm leading-relaxed text-navy">{n.title}</p>
               </SmartLink>
             </li>
           ))}
@@ -154,19 +164,43 @@ export function ReportsGrid({ reports }: { reports: Report[] }) {
             <Link
               key={r.number}
               href={r.href}
-              className={`group flex flex-col border-t-[3px] pt-6 ${i === 0 ? "border-gold" : "border-navy"}`}
+              style={{ clipPath: "polygon(0 0, 84% 0, 100% 12%, 100% 100%, 0 100%)" }}
+              className={`group relative flex min-h-[260px] flex-col p-7 transition-transform hover:-translate-y-1 ${
+                i === 0 ? "bg-navy text-white" : "bg-[#eef1f6] text-navy"
+              }`}
             >
-              <span className="font-playfair text-3xl font-bold text-navy">{r.number}</span>
-              <span className="mt-3 font-inter text-[11px] font-semibold tracking-[0.16em] text-gold uppercase">
+              {/* 角の折り返し */}
+              <span
+                aria-hidden="true"
+                className={`absolute right-0 top-0 h-[12%] w-[16%] ${i === 0 ? "bg-[#26407a]" : "bg-[#d7dde8]"}`}
+                style={{ clipPath: "polygon(0 0, 0 100%, 100% 100%)" }}
+              />
+              <FileText
+                size={18}
+                strokeWidth={1.75}
+                aria-hidden="true"
+                className={i === 0 ? "text-gold" : "text-navy"}
+              />
+              <span className={`mt-4 font-playfair text-3xl font-bold ${i === 0 ? "text-gold" : "text-navy"}`}>
+                {r.number}
+              </span>
+              <span
+                className={`mt-3 font-inter text-[11px] font-semibold tracking-[0.16em] uppercase ${
+                  i === 0 ? "text-white/70" : "text-gold"
+                }`}
+              >
                 {r.category}
               </span>
-              <h3 className="mt-3 font-playfair text-xl font-bold leading-snug text-navy group-hover:text-gold transition-colors">
-                {r.title}
-              </h3>
+              <h3 className="mt-3 font-playfair text-xl font-bold leading-snug group-hover:underline">{r.title}</h3>
               {r.subtitle && (
-                <p className="mt-2 font-inter text-sm leading-relaxed text-navy/60">{r.subtitle}</p>
+                <p className={`mt-2 font-inter text-sm leading-relaxed ${i === 0 ? "text-white/70" : "text-navy/60"}`}>
+                  {r.subtitle}
+                </p>
               )}
-              <span className="mt-auto pt-6 font-inter text-xs tracking-widest text-navy/40">{r.date}</span>
+              <span className={`mt-auto pt-6 font-inter text-xs tracking-widest ${i === 0 ? "text-white/55" : "text-navy/45"}`}>
+                {i === 0 ? "LATEST · " : ""}
+                {r.date}
+              </span>
             </Link>
           ))}
         </div>
@@ -183,10 +217,14 @@ export function MediaThemes() {
         <div>
           <Label>Media &amp; Writing</Label>
           <p className="mt-3 font-inter text-sm text-navy/55">寄稿・執筆・コメンテーターとしての主な発信先</p>
-          <ul className="mt-6 grid grid-cols-2 gap-x-6">
-            {MEDIA_OUTLETS.map((m) => (
-              <li key={m} className="border-t border-navy/10 py-4 font-playfair text-lg font-semibold text-navy">
-                {m}
+          <ul className="mt-6 flex flex-wrap gap-3">
+            {MEDIA_OUTLETS.map(({ name, icon: Icon }) => (
+              <li
+                key={name}
+                className="inline-flex items-center gap-2 rounded-full border border-navy px-4 py-2 font-playfair text-base font-semibold text-navy"
+              >
+                <Icon size={16} strokeWidth={1.75} aria-hidden="true" className="text-gold" />
+                {name}
               </li>
             ))}
           </ul>
@@ -208,7 +246,10 @@ export function MediaThemes() {
                   href={t.href}
                   className="flex items-baseline justify-between gap-4 py-4 hover:opacity-70 transition-opacity"
                 >
-                  <span className="font-playfair text-lg font-semibold text-navy">{t.label}</span>
+                  <span className="flex items-center gap-3 font-playfair text-lg font-semibold text-navy">
+                    <t.icon size={20} strokeWidth={1.6} aria-hidden="true" className="text-gold" />
+                    {t.label}
+                  </span>
                   <span className="shrink-0 font-inter text-xs font-semibold tracking-[0.1em] text-gold">
                     {t.en} →
                   </span>
