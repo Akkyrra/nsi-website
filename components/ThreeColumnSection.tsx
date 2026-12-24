@@ -4,6 +4,11 @@ import { useState } from "react";
 
 const reports = [
   {
+    category: "CREATOR ECONOMY",
+    title: "#004 Creator Enterprise",
+    href: "/reports/004",
+  },
+  {
     category: "INTANGIBLE ASSETS",
     title: "#003 Intangible Integration",
     href: "/reports/003",

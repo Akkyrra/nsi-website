@@ -34,18 +34,18 @@ export default function HeroSection() {
             </p>
             <div>
               <p className="font-inter text-xs text-gold/60 tracking-widest uppercase mb-2">
-                Intangible Assets · #003
+                Creator Economy · #004
               </p>
               <h2 className="font-playfair text-xl lg:text-2xl font-bold text-white leading-snug mb-3">
-                Intangible Integration
+                Creator Enterprise
               </h2>
               <p className="font-inter text-xs text-white/60 leading-relaxed">
-                広告産業のインテグレーション史から、Intangible IntegrationとMultiplier Deploymentという新しい経営実践を構想する。広告は、企業に何を残せるか——その問いに挑む、NSI第一期三部作の完結編。
+                クリエイターは、商品をつくり、販路を持ち、企業として買収される存在になった。インフルエンサー活用が4P全体へ広がる構図と、人気が事業になり資本として値付けされる市場の現在を描き、その統合の担い手は誰かを問う。
               </p>
             </div>
             <div className="border-t border-white/20 pt-5">
               <a
-                href="/reports/003"
+                href="/reports/004"
                 className="font-inter text-xs font-semibold text-gold tracking-widest uppercase hover:text-white transition-colors inline-flex items-center gap-2 group"
               >
                 READ REPORT
