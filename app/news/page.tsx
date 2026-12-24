@@ -4,77 +4,9 @@ import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-type Category = "MEDIA" | "REPORT" | "EVENT" | "BOOK" | "NEWSLETTER";
+import { news as newsItems, type NewsCategory } from "@/data/news";
 
-interface NewsItem {
-  date: string;
-  category: Category;
-  title: string;
-  href: string;
-  external: boolean;
-}
-
-// ── ニュース一覧 ──────────────────────────────────────────
-// 追加するときは先頭に追記（新しい順）
-const newsItems: NewsItem[] = [
-  {
-    date: "2026.12.24",
-    category: "REPORT",
-    title: "#004 クリエイターは企業になる ―― 人気が事業を生み、資本として値付けされる回路 公開",
-    href: "/reports/004",
-    external: false,
-  },
-  {
-    date: "2026.10.28",
-    category: "MEDIA",
-    title: "Forbes JAPAN「無形資産時代、広告・マーケの新たな役割　「どの施策で売れた？」の次に問うべきこと」を寄稿",
-    href: "https://forbesjapan.com/articles/detail/107307",
-    external: true,
-  },
-  {
-    date: "2026.10.05",
-    category: "BOOK",
-    title: "『広告白書2026-27年版』に「AI時代のSNSは「関心市場」へ」を共著者として執筆",
-    href: "https://www.nikkei-koken.gr.jp/publication/6560/",
-    external: true,
-  },
-  {
-    date: "2026.10.02",
-    category: "REPORT",
-    title: "#003 Intangible Integration ―― 「伝え方の統合」から「無形資産の統合」へ 公開",
-    href: "/reports/003",
-    external: false,
-  },
-  {
-    date: "2026.09.15",
-    category: "MEDIA",
-    title: "朝日新聞 Business Hub「無形資産」を寄稿",
-    href: "https://adv.asahi.com/series/commentary/16869420",
-    external: true,
-  },
-  {
-    date: "2026.08.31",
-    category: "REPORT",
-    title: "#002 インフルエンサー施策が終わったあと、ブランドに何が残るか 公開",
-    href: "/reports/002",
-    external: false,
-  },
-  {
-    date: "2026.06.24",
-    category: "MEDIA",
-    title: "NSIの開設、そして第一弾レポートの発表についてプレスリリースを配信しました",
-    href: "https://prtimes.com/main/html/rd/p/000000003.000183425.html",
-    external: true,
-  },
-  {
-    date: "2026.06.24",
-    category: "REPORT",
-    title: "#001 ファン資本の再設計 公開",
-    href: "/reports",
-    external: false,
-  },
-];
-// ────────────────────────────────────────────────────────
+type Category = NewsCategory;
 
 const categoryColors: Record<Category, string> = {
   MEDIA:      "text-sky-600     bg-sky-50    border-sky-200",
