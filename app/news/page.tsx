@@ -18,6 +18,13 @@ interface NewsItem {
 // 追加するときは先頭に追記（新しい順）
 const newsItems: NewsItem[] = [
   {
+    date: "2026.12.24",
+    category: "REPORT",
+    title: "#004 Creator Enterprise 公開",
+    href: "/reports/004",
+    external: false,
+  },
+  {
     date: "2026.10.02",
     category: "REPORT",
     title: "#003 Intangible Integration 公開",

@@ -32,14 +32,14 @@ export default function ReportsPage() {
             {/* Report info */}
             <div>
               <p className="font-inter text-xs font-semibold text-navy/40 tracking-widest uppercase mb-4">
-                Intangible Assets · #003
+                Creator Economy · #004
               </p>
               <h2 className="font-playfair text-3xl lg:text-4xl font-bold text-navy leading-snug mb-6">
-                Intangible Integration
+                Creator Enterprise
               </h2>
               <div className="w-10 h-0.5 bg-gold mb-6" />
               <p className="font-inter text-base text-navy/65 leading-relaxed">
-                広告産業のインテグレーション史から、Intangible IntegrationとMultiplier Deploymentという新しい経営実践を構想する。広告は、企業に何を残せるか——その問いに挑む、NSI第一期三部作の完結編。
+                クリエイターは、商品をつくり、販路を持ち、企業として買収される存在になった。インフルエンサー活用が4P全体へ広がる構図と、人気が事業になり資本として値付けされる市場の現在を描き、その統合の担い手は誰かを問う。
               </p>
             </div>
 
@@ -66,7 +66,7 @@ export default function ReportsPage() {
             {/* CTA */}
             <div>
               <a
-                href="/reports/003"
+                href="/reports/004"
                 className="inline-block font-inter text-sm font-semibold bg-navy text-gold px-8 py-4 rounded tracking-widest uppercase hover:bg-navy/85 transition-colors"
               >
                 レポートを読む →
@@ -84,6 +84,24 @@ export default function ReportsPage() {
           </p>
 
           <div className="max-w-3xl flex flex-col gap-6">
+            <p className="font-inter text-xs font-semibold text-navy/40 tracking-widest uppercase mb-1">
+              Intangible Assets · #003
+            </p>
+            <h3 className="font-playfair text-xl lg:text-2xl font-bold text-navy leading-snug">
+              Intangible Integration
+            </h3>
+            <p className="font-inter text-base text-navy/65 leading-relaxed">
+              広告産業のインテグレーション史から、Intangible IntegrationとMultiplier Deploymentという新しい経営実践を構想する。広告は、企業に何を残せるか——その問いに挑む、NSI第一期三部作の完結編。
+            </p>
+            <a
+              href="/reports/003"
+              className="font-inter text-sm font-semibold text-navy hover:text-gold transition-colors"
+            >
+              レポートを読む →
+            </a>
+          </div>
+
+          <div className="max-w-3xl flex flex-col gap-6 mt-14 pt-14 border-t border-navy/10">
             <p className="font-inter text-xs font-semibold text-navy/40 tracking-widest uppercase mb-1">
               Influencer Marketing · #002
             </p>
