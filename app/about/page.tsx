@@ -107,6 +107,30 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Our Statement */}
+      <section className="bg-white py-20 lg:py-28">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <div>
+            <p className="font-inter text-xs font-semibold tracking-[0.2em] text-gold uppercase mb-8">
+              Our Statement
+            </p>
+            <h2 className="font-playfair text-3xl lg:text-4xl xl:text-5xl font-bold leading-tight">
+              <span className="text-navy">Strategy, done right, </span>
+              <span className="text-gold">creates resonance.</span>
+              <br />
+              <span className="text-navy">That </span>
+              <span className="text-gold">resonance</span>
+              <span className="text-navy"> takes your business beyond the expected.</span>
+            </h2>
+          </div>
+          <p className="font-playfair text-xl lg:text-2xl text-navy/80 leading-relaxed">
+            正しい戦略は、共鳴を生む。
+            <br />
+            その共鳴が、事業を予測の先へ連れていく。
+          </p>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="bg-navy py-20 lg:py-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-center gap-5">

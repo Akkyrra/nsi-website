@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -21,6 +21,14 @@ type Filter = typeof ALL | Category;
 
 export default function NewsPage() {
   const [active, setActive] = useState<Filter>(ALL);
+
+  // /news?category=MEDIA のようにカテゴリを指定して開けるようにする
+  useEffect(() => {
+    const c = new URLSearchParams(window.location.search).get("category")?.toUpperCase();
+    if (c && (["MEDIA", "REPORT", "EVENT", "BOOK", "NEWSLETTER"] as string[]).includes(c)) {
+      setActive(c as Category);
+    }
+  }, []);
 
   const filters: Filter[] = [ALL, "MEDIA", "REPORT", "NEWSLETTER", "EVENT", "BOOK"];
 
