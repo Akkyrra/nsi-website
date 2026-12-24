@@ -35,7 +35,7 @@ export default function ReportsPage() {
                 Creator Economy · #004
               </p>
               <h2 className="font-playfair text-3xl lg:text-4xl font-bold text-navy leading-snug mb-6">
-                Creator Enterprise
+                クリエイターは企業になる ―― 人気が事業を生み、資本として値付けされる回路
               </h2>
               <div className="w-10 h-0.5 bg-gold mb-6" />
               <p className="font-inter text-base text-navy/65 leading-relaxed">
@@ -88,7 +88,7 @@ export default function ReportsPage() {
               Intangible Assets · #003
             </p>
             <h3 className="font-playfair text-xl lg:text-2xl font-bold text-navy leading-snug">
-              Intangible Integration
+              Intangible Integration ―― 「伝え方の統合」から「無形資産の統合」へ
             </h3>
             <p className="font-inter text-base text-navy/65 leading-relaxed">
               広告産業のインテグレーション史から、Intangible IntegrationとMultiplier Deploymentという新しい経営実践を構想する。広告は、企業に何を残せるか——その問いに挑む、NSI第一期三部作の完結編。

@@ -37,7 +37,7 @@ export default function HeroSection() {
                 Creator Economy · #004
               </p>
               <h2 className="font-playfair text-xl lg:text-2xl font-bold text-white leading-snug mb-3">
-                Creator Enterprise
+                クリエイターは企業になる ―― 人気が事業を生み、資本として値付けされる回路
               </h2>
               <p className="font-inter text-xs text-white/60 leading-relaxed">
                 クリエイターは、商品をつくり、販路を持ち、企業として買収される存在になった。インフルエンサー活用が4P全体へ広がる構図と、人気が事業になり資本として値付けされる市場の現在を描き、その統合の担い手は誰かを問う。
