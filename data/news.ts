@@ -21,6 +21,13 @@ export const news: NewsItem[] = [
     external: false,
   },
   {
+    date: "2026.11.12",
+    category: "EVENT",
+    title: "NSI主催のオンラインセミナー「AI時代のSNSマーケティング」を開催",
+    href: "https://dcxforce.co.jp/11-20%ef%bc%88%e9%87%91%ef%bc%89%e3%81%ab%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e3%82%bb%e3%83%9f%e3%83%8a%e3%83%bc%e3%80%8cai%e6%99%82%e4%bb%a3%e3%81%aesns%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86/",
+    external: true,
+  },
+  {
     date: "2026.10.28",
     category: "MEDIA",
     title: "Forbes JAPAN「無形資産時代、広告・マーケの新たな役割　「どの施策で売れた？」の次に問うべきこと」を寄稿",
