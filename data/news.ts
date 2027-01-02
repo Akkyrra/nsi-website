@@ -14,6 +14,13 @@ export interface NewsItem {
 // 追加するときは先頭に追記（新しい順）。/news とトップの NEWS & MEDIA が共通で使う
 export const news: NewsItem[] = [
   {
+    date: "2026.12.29",
+    category: "REPORT",
+    title: "#005 AI×生活者の「二重デコーディング（Double Decoding）」 公開",
+    href: "/reports/005",
+    external: false,
+  },
+  {
     date: "2026.12.24",
     category: "REPORT",
     title: "#004 クリエイターは企業になる ―― 人気が事業を生み、資本として値付けされる回路 公開",
