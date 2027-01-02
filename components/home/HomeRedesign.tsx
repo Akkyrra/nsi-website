@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { FileText, Tv, BookOpen, MessageCircle, Users, Megaphone, Gem, Store, type LucideIcon } from "lucide-react";
+import { FileText, Tv, BookOpen, MessageCircle, Users, Megaphone, Gem, Store, Bot, type LucideIcon } from "lucide-react";
 import { CategoryBadge } from "@/components/CategoryIcon";
 import type { NewsItem } from "@/data/news";
 import type { Report } from "@/data/reports";
@@ -19,6 +19,7 @@ const THEMES: { label: string; en: string; href: string; icon: LucideIcon }[] = 
   { label: "インフルエンサー施策の資産化", en: "After the Campaign", href: "/reports/002", icon: Megaphone },
   { label: "無形資産の統合", en: "Intangible Integration", href: "/reports/003", icon: Gem },
   { label: "クリエイターの事業化", en: "Creator Enterprise", href: "/reports/004", icon: Store },
+  { label: "AI時代の生活者行動", en: "Double Decoding", href: "/reports/005", icon: Bot },
 ];
 
 // light: 紺地の上で使うラベル。現状は同じ gold だが、呼び出し側の意図を残す
@@ -159,7 +160,7 @@ export function ReportsGrid({ reports }: { reports: Report[] }) {
             All Reports →
           </Link>
         </div>
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {sorted.map((r, i) => (
             <Link
               key={r.number}

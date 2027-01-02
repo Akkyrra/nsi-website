@@ -11,6 +11,16 @@ export interface Report {
 // 新しいレポートは配列に追加する（並びはトップ側で日付の降順に整える）
 export const reports: Report[] = [
   {
+    number: "#005",
+    category: "AI & CONSUMERS",
+    title: "AI×生活者の「二重デコーディング（Double Decoding）」",
+    subtitle: "「AIに選ばれる」の誤解を超えて",
+    summary:
+      "生活者はAIに買い物を「代行」させているのではない。機械が読み換えた世界を、もう一度自分の文脈で読み直している。AIと生活者が入れ子になって読み合う構造を「二重デコーディング」として定式化し、企業コミュニケーションとブランド資産の再設計を論じる。",
+    href: "/reports/005",
+    date: "2026.12.29",
+  },
+  {
     number: "#004",
     category: "CREATOR ECONOMY",
     title: "クリエイターは企業になる",

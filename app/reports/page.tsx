@@ -32,14 +32,14 @@ export default function ReportsPage() {
             {/* Report info */}
             <div>
               <p className="font-inter text-xs font-semibold text-navy/40 tracking-widest uppercase mb-4">
-                Creator Economy · #004
+                AI & Consumers · #005
               </p>
               <h2 className="font-playfair text-3xl lg:text-4xl font-bold text-navy leading-snug mb-6">
-                クリエイターは企業になる ―― 人気が事業を生み、資本として値付けされる回路
+                AI×生活者の「二重デコーディング（Double Decoding）」
               </h2>
               <div className="w-10 h-0.5 bg-gold mb-6" />
               <p className="font-inter text-base text-navy/65 leading-relaxed">
-                クリエイターは、商品をつくり、販路を持ち、企業として買収される存在になった。インフルエンサー活用が4P全体へ広がる構図と、人気が事業になり資本として値付けされる市場の現在を描き、その統合の担い手は誰かを問う。
+                生活者はAIに買い物を「代行」させているのではない。機械が読み換えた世界を、もう一度自分の文脈で読み直している。AIと生活者が入れ子になって読み合う構造を「二重デコーディング」として定式化し、企業コミュニケーションとブランド資産の再設計を論じる。
               </p>
             </div>
 
@@ -66,7 +66,7 @@ export default function ReportsPage() {
             {/* CTA */}
             <div>
               <a
-                href="/reports/004"
+                href="/reports/005"
                 className="inline-block font-inter text-sm font-semibold bg-navy text-gold px-8 py-4 rounded tracking-widest uppercase hover:bg-navy/85 transition-colors"
               >
                 レポートを読む →
@@ -84,6 +84,24 @@ export default function ReportsPage() {
           </p>
 
           <div className="max-w-3xl flex flex-col gap-6">
+            <p className="font-inter text-xs font-semibold text-navy/40 tracking-widest uppercase mb-1">
+              Creator Economy · #004
+            </p>
+            <h3 className="font-playfair text-xl lg:text-2xl font-bold text-navy leading-snug">
+              クリエイターは企業になる ―― 人気が事業を生み、資本として値付けされる回路
+            </h3>
+            <p className="font-inter text-base text-navy/65 leading-relaxed">
+              クリエイターは、商品をつくり、販路を持ち、企業として買収される存在になった。インフルエンサー活用が4P全体へ広がる構図と、人気が事業になり資本として値付けされる市場の現在を描き、その統合の担い手は誰かを問う。
+            </p>
+            <a
+              href="/reports/004"
+              className="font-inter text-sm font-semibold text-navy hover:text-gold transition-colors"
+            >
+              レポートを読む →
+            </a>
+          </div>
+
+          <div className="max-w-3xl flex flex-col gap-6 mt-14 pt-14 border-t border-navy/10">
             <p className="font-inter text-xs font-semibold text-navy/40 tracking-widest uppercase mb-1">
               Intangible Assets · #003
             </p>
